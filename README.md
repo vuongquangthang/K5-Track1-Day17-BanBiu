@@ -25,7 +25,7 @@ Thành viên có thể sửa biên bản và danh sách việc ngay trong nhóm 
 
 ## 2. Problem Hypothesis Brief
 
-Tài liệu chi tiết: [docs/problem-hypothesis-brief.md](docs/problem-hypothesis-brief.md)
+Tài liệu chi tiết: [problem-hypothesis-brief.md](problem-hypothesis-brief.md)
 
 ### Capability trung tính
 
@@ -68,7 +68,7 @@ Khi nhiệm vụ đã được phân công, người điều phối vẫn có th
 
 ## 3. Conversation Guide
 
-Tài liệu chi tiết: [docs/conversation-guide.md](docs/conversation-guide.md)
+Tài liệu chi tiết: [conversation-guide.md](conversation-guide.md)
 
 ### Tiêu chí tuyển
 
@@ -126,8 +126,8 @@ Nếu người tham gia không nhớ tình huống như câu 3, hỏi: “Trong 
 
 | Thành viên/interviewee | Người dùng đã nói hoặc làm gì? (nguyên văn/sự kiện) | Nhóm hiểu điều đó nghĩa là gì? (diễn giải) | Với giả thuyết A/B: ủng hộ, bác bỏ hay chưa rõ? |
 |---|---|---|---|
-| Vương Quang Thăng – interviewee mã: chờ bổ sung | Chờ phỏng vấn thật | Chưa diễn giải | Chưa rõ |
-| Nguyễn Mạnh Quy – interviewee mã: chờ bổ sung | Chờ phỏng vấn thật | Chưa diễn giải | Chưa rõ |
+| Vương Quang Thắng – interviewee mã: chờ bổ sung | Chờ phỏng vấn thật | Chưa diễn giải | Chưa rõ |
+| Nguyễn Mạnh Quyền (2A202603518) – 2A202603419 | - *"Có một số nhiệm vụ chưa rõ yêu cầu nên các thành viên phải nhắn tin hỏi lại nhóm trưởng để xác nhận."*<br>- Chủ động nhắn tin hỏi lại nhóm trưởng mất 15–20 phút; khi tin nhắn không rõ đã gọi điện trực tiếp; khiến tiến độ chậm một chút (lặp lại vài lần, gần nhất tuần trước).<br>- *"Có một thành viên từng hoàn thành công việc muộn do là chưa sắp xếp được thời gian và có việc cá nhân đột xuất."*<br>- *"Điều khiến tôi mất công nhất là phải liên tục nhắn tin hỏi tiến độ, nhắc nhở thành viên và tổng hợp xem những công việc nào đã hoàn thành và công việc nào vẫn còn đang tồn đọng để tiếp tục xử lý."* | Dù nhóm đã dùng Google Sheet và nhóm chat, thông tin yêu cầu công việc sau họp vẫn chưa đủ rõ khiến thành viên mất thời gian hỏi lại (cần gọi điện để chốt). Đồng thời, ngay cả khi việc đã rõ, tiến độ vẫn có thể chậm do vấn đề sắp xếp thời gian cá nhân, buộc người theo dõi phải nhắc nhở và tổng hợp thủ công. | Ủng hộ cả **A** (thiếu rõ ràng yêu cầu công việc sau họp) và **B** (đã rõ việc vẫn chậm + tốn công theo dõi tiến độ). Cần thêm 2 cuộc phỏng vấn còn lại để kiểm tra pattern lặp lại. |
 | Nguyễn Xuân Hùng – interviewee mã: chờ bổ sung | Chờ phỏng vấn thật | Chưa diễn giải | Chưa rõ |
 
 ### Insight 1–3
@@ -151,17 +151,30 @@ Nếu người tham gia không nhớ tình huống như câu 3, hỏi: “Trong 
 
 Mỗi thành viên tự hoàn thành sau lượt phỏng vấn do chính mình thực hiện. Không dùng câu trả lời giả định hoặc yêu cầu AI viết thay trải nghiệm cá nhân.
 
-### Vương Quang Thăng – 2A202603855
+### Vương Quang Thắng – 2A202603855
 
 1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết? **[Chờ tự viết sau phỏng vấn]**
 2. Câu hỏi nào giúp người dùng kể tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu? **[Chờ tự viết sau phỏng vấn]**
 3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì? **[Chờ tự viết sau phỏng vấn]**
 
-### Nguyễn Mạnh Quy – 2A202603518
+### Nguyễn Mạnh Quyền – 2A202603518
 
-1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết? **[Chờ tự viết sau phỏng vấn]**
-2. Câu hỏi nào giúp người dùng kể tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu? **[Chờ tự viết sau phỏng vấn]**
-3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì? **[Chờ tự viết sau phỏng vấn]**
+1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?
+
+Mình thấy khó khăn không nằm ở việc ghi nhận công việc, vì nhóm đã có Google Sheet và deadline thống nhất trong buổi họp. Vấn đề nằm ở khâu sau họp. Một số nhiệm vụ không rõ yêu cầu nên thành viên phải nhắn hỏi lại nhóm trưởng, mỗi lần mất khoảng 15–20 phút. Trao đổi qua tin nhắn đôi khi không rõ ràng, đến mức bạn ấy phải gọi điện để giải quyết nhanh hơn. Tình trạng này xảy ra vài lần, gần nhất là cuộc họp tuần trước, và làm tiến độ chậm "một chút". Ở phía nhóm trưởng, việc tốn công nhất là liên tục nhắn hỏi tiến độ, nhắc nhở và tổng hợp việc nào đã xong, việc nào còn tồn đọng. Mình cũng nhận ra nguyên nhân trễ việc ở đây là chưa sắp xếp được thời gian và việc cá nhân đột xuất, nên nếu chỉ làm công cụ nhắc việc thì có thể chưa giải quyết hết vấn đề.
+
+2. Câu hỏi nào giúp người dùng kể tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?
+
+- Những câu neo vào thời điểm cụ thể ("trong 7 ngày gần đây", "lần gần nhất") giúp bạn ấy kể được buổi họp thực tế, từ họp, chat nhóm, Google Sheet đến việc nhắn hỏi lại.
+- Mình bỏ lỡ tín hiệu ở câu "khó nhất là trao đổi qua tin nhắn, đôi khi không rõ ràng". Mình chưa hỏi sâu là không rõ ở điểm nào, hiểu sai chuyện gì, và gọi điện xong thì đã giải quyết hết chưa.
+- Con số 15–20 phút cũng chưa được đào sâu. Mình chưa hỏi bao lâu một lần, ảnh hưởng đến việc gì và so với bình thường thì thế nào.
+- Bạn ấy nói về cả việc nhắn hỏi nhóm trưởng lẫn việc nhắc nhở thành viên, nhưng mình chưa làm rõ bạn ấy đang ở vai nào.
+- Câu về thành viên hoàn thành muộn có vẻ là câu đóng (có/không), nên có thể mình đã dẫn dắt một chút.
+
+3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?
+
+- Hỏi ai: mình sẽ phỏng vấn thêm một nhóm trưởng, người chịu chi phí lớn nhất khi nhắc việc và tổng hợp tiến độ. Mình cũng muốn nghe một thành viên hay trễ deadline để hiểu từ phía họ.
+- Hỏi gì: mình sẽ chuyển sang câu mở như "Kể mình nghe lần gần nhất bạn phải nhắc ai đó, từ lúc nhận ra đến lúc xong". Mình cũng muốn hỏi vì sao Google Sheet và nhóm chat hiện tại chưa đủ, mỗi tuần mất bao nhiêu thời gian cho việc này, và họ đã thử cách nào khác chưa.
 
 ### Nguyễn Xuân Hùng – 2A202603599
 
@@ -174,8 +187,8 @@ Mỗi thành viên tự hoàn thành sau lượt phỏng vấn do chính mình t
 ### Công cụ và mục đích
 
 - **Công cụ:** ChatGPT.
-- **Các hạng mục được AI hỗ trợ:** phân tích solution directive Case 6; đề xuất cách diễn đạt capability trung tính; dựng bản nháp Change, Actor, Situation & Job, JTBD và hai Pain Hypothesis cạnh tranh; soạn/rà soát Conversation Guide; tạo kịch bản Mock Interview để luyện tập; đề xuất cấu trúc Interview Record, Insight Summary, README và mẫu repo.
-- **Người sử dụng:** cần ghi chính xác thành viên thực tế đã trực tiếp sử dụng AI trong nhóm. Cuộc trò chuyện này chưa xác minh đầy đủ ai trong ba thành viên đã sử dụng công cụ.
+- **Các hạng mục được AI hỗ trợ:** phân tích solution directive Case 6; đề xuất cách diễn đạt capability trung tính; dựng bản nháp Change, Actor, Situation & Job, JTBD và hai Pain Hypothesis cạnh tranh; soạn/rà soát Conversation Guide & kịch bản lời thoại phỏng vấn; bóc transcript nguyên văn từ file ghi âm thật của `2A202603518` và điền bản nháp Interview Record; đề xuất cấu trúc Insight Summary, README và mẫu repo.
+- **Người sử dụng:** Nguyễn Mạnh Quyền (2A202603518) sử dụng để soạn kịch bản lời thoại, bóc transcript và tổng hợp ghi chú từ bản ghi âm thật (cần bổ sung thêm tên các thành viên khác nếu có sử dụng).
 
 ### Giới hạn, điểm có thể sai/hời hợt và cách nhóm xử lý
 
