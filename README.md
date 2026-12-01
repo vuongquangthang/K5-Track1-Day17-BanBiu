@@ -187,7 +187,7 @@ Mỗi thành viên tự hoàn thành sau lượt phỏng vấn do chính mình t
 
 ## 7. Tổ chức file và trạng thái nộp
 
-Các Interview Record, transcript và recording link được đặt trong thư mục `interview/`. Xem [interview/README.md](interview/README.md) để biết file nào thuộc thành viên nào và trạng thái cần bổ sung.
+Hồ sơ phỏng vấn nằm trong [thư mục interview](interview/). Mỗi bộ hồ sơ gồm ghi chú, transcript và bản ghi hoặc đường dẫn bản ghi. Tên file bắt đầu bằng mã học viên.
 
 **Trạng thái hiện tại:**
 
