@@ -7,4 +7,9 @@ Mình hỏi một người về cách nhóm theo dõi công việc sau cuộc h�
 
 Người tham gia đã đồng ý tham gia phỏng vấn. Thời điểm buổi họp được kể chưa được xác nhận là trong bảy ngày trước lúc phỏng vấn.
 
-Ghi chú đầy đủ, transcript tự động và file ghi âm đang được giữ cục bộ. ChatGPT hỗ trợ soạn phần tóm tắt. Reflection do người phỏng vấn tự viết.
+## Tài liệu
+
+- [Ghi chú phỏng vấn](2A202603599-notes.md)
+- [Transcript tự động cần nghe đối chiếu](2A202603599-transcript.md)
+
+File ghi âm được giữ cục bộ. ChatGPT hỗ trợ soạn phần tóm tắt. Reflection do người phỏng vấn tự viết.
