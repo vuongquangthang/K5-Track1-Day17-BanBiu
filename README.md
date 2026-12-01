@@ -120,7 +120,7 @@ Nếu người tham gia không nhớ tình huống như câu 3, hỏi: “Trong 
 
 ## 4. Insight Summary
 
-**Trạng thái: Chờ dữ liệu phỏng vấn thật.** Hiện chưa có Interview Record thật nào được cung cấp trong hồ sơ này. Không có cơ sở để nói điều gì lặp lại ở hai người trở lên hoặc để kết luận A/B được ủng hộ hay bị bác bỏ.
+**Trạng thái: Đã có ghi chú của một cuộc phỏng vấn.** Phần của Hùng đã có một trường hợp thực tế. Nhóm cần đọc thêm các cuộc phỏng vấn khác trước khi kết luận điều gì lặp lại hoặc giả thuyết A/B phù hợp hơn.
 
 ### Bảng gom evidence
 
@@ -128,7 +128,7 @@ Nếu người tham gia không nhớ tình huống như câu 3, hỏi: “Trong 
 |---|---|---|---|
 | Vương Quang Thăng – interviewee mã: chờ bổ sung | Chờ phỏng vấn thật | Chưa diễn giải | Chưa rõ |
 | Nguyễn Mạnh Quy – interviewee mã: chờ bổ sung | Chờ phỏng vấn thật | Chưa diễn giải | Chưa rõ |
-| Nguyễn Xuân Hùng – interviewee mã: chờ bổ sung | Chờ phỏng vấn thật | Chưa diễn giải | Chưa rõ |
+| Nguyễn Xuân Hùng – NAM-01 | Một người tham gia mô tả cách nhóm giao việc sau họp và cách hỏi lại khi thông tin chưa rõ. | Việc làm rõ đầu việc là một điểm cần hỏi sâu hơn. Chưa có bằng chứng về tần suất hay mức độ ảnh hưởng. | A cần kiểm tra thêm. Chưa đủ dữ liệu để đánh giá B. |
 
 ### Insight 1–3
 
@@ -189,7 +189,7 @@ Mỗi thành viên tự hoàn thành sau lượt phỏng vấn do chính mình t
 
 ## 7. Tổ chức file và trạng thái nộp
 
-Các Interview Record, transcript và recording link được đặt trong thư mục `interview/`. Xem [interview/README.md](interview/README.md) để biết file nào thuộc thành viên nào và trạng thái cần bổ sung.
+Bản tóm tắt đã ẩn danh được đặt trong thư mục `interview/`. Xem [interview/README.md](interview/README.md) để biết file nào thuộc thành viên nào và trạng thái cần bổ sung.
 
 **Trạng thái hiện tại:**
 
