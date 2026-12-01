@@ -1,84 +1,95 @@
+---
+noteId: "9afdfc10eda111f1834c6f14073a2eba"
+tags: []
 
+---
 
 # Problem Hypothesis Brief – Case 6
 
 **Nhóm:** BanBiu  
 **Case:** Meeting notes – Biên bản và chia việc tự động  
-**Trạng thái:** Hypothesis, chưa được xác nhận bằng phỏng vấn.
+**Trạng thái sau phỏng vấn:** Hai giả thuyết ban đầu vẫn được giữ; evidence hiện chưa đủ để kết luận chúng đã được chứng minh.
 
-## 1. Solution directive
+## 1. Solution
 
-Khi nhóm họp online, AI vào cuộc họp để ghi âm và chép lời. Khi cuộc họp kết thúc, AI dùng bản chép lời để: (1) viết biên bản tóm tắt ý chính và quyết định; (2) nhận ra ai nhận việc gì, hạn khi nào; (3) gửi biên bản và danh sách việc vào nhóm chat; (4) nhắc từng người trước hạn. Thành viên có thể sửa biên bản và danh sách việc ngay trong nhóm chat.
+Khi nhóm họp online, AI ghi âm và chép lời. Sau cuộc họp, AI có thể tóm tắt quyết định và trích xuất nhiệm vụ, người phụ trách, deadline rồi chia sẻ trong nhóm chat để thành viên xem và xác nhận. Đây là solution directive ban đầu, không phải problem đã được chứng minh.
 
-## 2. Capability trung tính
+## 2. Change
 
-Tạo ra một bản ghi thống nhất về nội dung đã thống nhất trong cuộc họp, gồm quyết định, nhiệm vụ, người phụ trách và thời hạn; giúp các thành viên cùng xem, cập nhật và theo dõi công việc sau cuộc họp. Capability không mặc định phải dùng AI.
+- Output có thể có: biên bản, danh sách nhiệm vụ, người phụ trách, deadline và thông báo.
+- Outcome kỳ vọng: thành viên hiểu việc cần làm, giảm kiểm tra lại, giảm công tổng hợp và nhắc tiến độ.
+- Giả định cần tiếp tục kiểm tra: người dùng tin tưởng thông tin, có quyền chỉnh sửa và thực hiện cập nhật sau cuộc họp.
 
-## 3. Change chain
+## 3. Actor
 
-Solution → thông tin cuộc họp được hệ thống hóa → thành viên nắm nhiệm vụ/người phụ trách/thời hạn → thành viên thực hiện và cập nhật công việc → nhóm phối hợp và hoàn thành kế hoạch tốt hơn.
-
-- Output có thể tạo ra: biên bản, danh sách nhiệm vụ, người phụ trách, deadline, thông báo.
-- Outcome kỳ vọng: hiểu thống nhất, giảm bỏ sót, giảm công sức phối hợp, cải thiện tiến độ.
-- Giả định: thành viên đọc, hiểu, xác nhận và hành động dựa trên thông tin.
-
-## 4. Actors
-
-| Actor | Công việc liên quan | Pain/hậu quả có thể có (cần kiểm tra) | Lợi ích có thể có |
-|---|---|---|---|
-| Người điều phối/nhóm trưởng | Tổng hợp, phân công, theo dõi | Tốn công tổng hợp, hỏi lại, nhắc việc | Theo dõi công việc dễ hơn |
-| Thành viên nhận nhiệm vụ | Tiếp nhận và làm việc | Có thể không rõ phạm vi, deadline hoặc phụ thuộc | Hiểu trách nhiệm và việc cần làm |
-| Người ghi biên bản | Ghi quyết định và nhiệm vụ | Có thể bỏ sót khi thảo luận nhanh | Giảm công sức ghi chép |
-| Cả nhóm | Phối hợp hoàn thành mục tiêu | Có thể hiểu khác nhau, chồng chéo hoặc bỏ sót | Phối hợp nhất quán hơn |
-
-**Actor ưu tiên điều tra:** người điều phối/người theo dõi công việc sau họp. Đây là hướng tiếp cận ban đầu, không phải kết luận actor có pain lớn nhất. Cần khai thác thêm phía thành viên nhận việc.
-
-## 5. Situation & Job
-
-Khi cuộc họp nhóm kết thúc và có các công việc cần tiếp tục thực hiện, người điều phối cố gắng đảm bảo mọi người hiểu rõ nhiệm vụ, trách nhiệm và thời hạn bằng cách tổng hợp, phân công và theo dõi thông tin qua các công cụ hiện có.
-
-### JTBD Hypothesis
-
-Khi cuộc họp nhóm kết thúc và có nhiều công việc cần tiếp tục thực hiện, tôi muốn xác định rõ những việc cần làm, ai chịu trách nhiệm và khi nào cần hoàn thành, để có thể phối hợp các thành viên và triển khai công việc chung đúng kế hoạch mà không phải liên tục hỏi lại hoặc tự tổng hợp thông tin.
-
-## 6. Pain hypotheses cạnh tranh
-
-### A – Thiếu rõ ràng về nhiệm vụ và trách nhiệm
-
-Khi cuộc họp kết thúc và có nhiều công việc cần thực hiện, người điều phối có thể gặp khó khăn trong việc duy trì thông tin rõ ràng, thống nhất về nhiệm vụ, người phụ trách và thời hạn vì thông tin được trao đổi bằng lời nói hoặc phân tán ở nhiều nguồn; điều này có thể khiến họ phải tổng hợp, hỏi lại hoặc nhắc nhở, làm tăng nguy cơ bỏ sót hay hiểu nhầm nhiệm vụ.
-
-### B – Khó theo dõi và thúc đẩy tiến độ
-
-Khi nhiệm vụ đã được phân công, người điều phối vẫn có thể gặp khó khăn trong việc đảm bảo công việc được thực hiện đúng kế hoạch vì tiến độ phụ thuộc vào thời gian, mức độ ưu tiên, nguồn lực và sự phối hợp của từng thành viên; điều này có thể dẫn đến chậm tiến độ hoặc phải phân chia lại công việc.
-
-**Hướng ưu tiên điều tra ban đầu:** A. **Cách giải thích cạnh tranh:** B.
-
-## 7. Evidence cần tìm
-
-| Cần kiểm tra | Điều làm giả thuyết mạnh hơn | Điều làm giả thuyết yếu đi |
+| Actor | Công việc | Evidence hoặc giả định |
 |---|---|---|
-| Situation | Có cuộc họp gần đây với quyết định/nhiệm vụ theo sau | Không có nhiệm vụ cần theo dõi |
-| Pain | Có sự kiện phải hỏi lại, hiểu nhầm hoặc bỏ sót | Thông tin luôn rõ, không có khó khăn đáng kể |
-| Workaround | Ghi riêng, rà chat, nhắn xác nhận, lập bảng theo dõi | Quy trình hiện tại đơn giản, không cần nỗ lực bổ sung |
-| Consequence | Chậm, trùng, bỏ sót, làm lại hoặc tốn thời gian rõ ràng | Không có hậu quả đáng kể |
-| Competing explanation B | Việc vẫn trễ dù người nhận hiểu rõ nhiệm vụ | Tiến độ tốt khi phân công rõ, vấn đề chủ yếu là thông tin |
+| Người điều phối/người theo dõi | Ghi biên bản, phân công, hỏi lại, nhắc tiến độ, tổng hợp trạng thái | Evidence từ hai record: có người ghi Google Docs/Sheet/Jira; có hành vi nhắc và tổng hợp thủ công. |
+| Thành viên nhận nhiệm vụ | Hiểu, thực hiện, báo tiến độ và hỏi rõ khi thiếu thông tin | Evidence: thành viên trong lượt 2A202603518 chủ động hỏi lại và gọi điện; còn thiếu nhiều góc nhìn độc lập. |
+| Cả nhóm | Chia sẻ quyết định, cập nhật trạng thái, hỗ trợ nhau hoàn thành | Evidence sơ bộ từ Jira, Google Docs/Sheet/chat; chưa xác nhận pattern chung. |
 
-## 8. Điều kiện có thể làm giả thuyết sai
+## 4. Situation & Job
 
-- Quy trình hiện tại đã rõ, ổn định và ít tốn công.
-- Thành viên hiểu nhiệm vụ và thời hạn ngay từ đầu, hiếm khi phải hỏi lại.
-- Chậm tiến độ chủ yếu do thiếu thời gian, kỹ năng, nguồn lực hoặc ưu tiên.
-- Vấn đề không lặp lại hoặc không tạo hậu quả đáng kể.
+Sau cuộc họp nhóm, thành viên cần tiếp tục thực hiện công việc đã thảo luận. Situation được ghi nhận gồm hai toolchain: Google Docs/Messenger và Google Sheet/group chat; lượt draft 599 cũng nêu Jira/Gate note.
 
-## 9. Solution Parking Lot – chưa chọn giải pháp
+**Job:** giữ thông tin nhiệm vụ, người phụ trách và thời hạn đủ rõ để phối hợp và hoàn thành công việc.
 
-| Hướng giải quyết | AI/Không AI |
+## 5. JTBD Hypothesis
+
+Khi cuộc họp kết thúc và có nhiều công việc cần thực hiện, tôi muốn xác định rõ việc cần làm, người chịu trách nhiệm và thời hạn để triển khai công việc chung mà không phải liên tục hỏi lại hoặc tự tổng hợp thông tin.
+
+## 6. Pain Hypothesis A
+
+**Giả thuyết ban đầu:** người điều phối gặp khó khăn duy trì thông tin rõ ràng và thống nhất về nhiệm vụ, người phụ trách và deadline sau cuộc họp.
+
+**Nhận định sau phỏng vấn:** Lượt 2A202603518 mô tả yêu cầu không rõ, mất 15–20 phút để hỏi và đôi khi phải gọi điện. Lượt 2A202603855 mô tả cần làm rõ phạm vi giao diện mất khoảng 5 phút, nhưng transcript trùng Mock Interview và chưa được xác minh. Lượt 599 mô tả Jira thiếu thông tin nhưng là bản draft chưa xác nhận.
+
+**Trạng thái hiện tại:** Được ủng hộ sơ bộ ở một participant, chưa đủ bằng chứng; không kết luận validated.
+
+## 7. Pain Hypothesis B
+
+**Giả thuyết ban đầu:** thành viên đã hiểu nhiệm vụ và deadline nhưng vẫn gặp khó khăn thực hiện, theo dõi tiến độ hoặc hoàn thành công việc.
+
+**Nhận định sau phỏng vấn:** một participant mô tả thành viên trễ việc dù đã rõ người và deadline do chưa sắp xếp thời gian hoặc việc cá nhân đột xuất. Lượt 2A202603855 cũng kể trường hợp tương tự do bận ôn thi, cùng với chi phí nhắc nhở và chia lại công việc. Đây là evidence cho nguyên nhân thực thi, nhưng hai ghi nhận không được coi là ba nguồn độc lập.
+
+**Trạng thái hiện tại:** Được ủng hộ sơ bộ, chưa đủ để kết luận chung.
+
+## 8. Evidence Map
+
+| Nhận diện evidence | Evidence thực tế | Kết luận có thể rút ra |
+|---|---|---|
+| Nhiệm vụ phải làm rõ | Nhắn hỏi lại nhóm trưởng 15–20 phút; gọi điện để giải quyết; phạm vi giao diện chưa rõ | Hỗ trợ A sơ bộ |
+| Deadline đã rõ nhưng công việc trễ | Thành viên trễ do thiếu thời gian hoặc việc cá nhân; nhóm chia lại công việc | Hỗ trợ B sơ bộ |
+| Theo dõi thủ công | Liên tục nhắn hỏi, nhắc nhở và tổng hợp trạng thái trong Google Sheet/chat | Thể hiện chi phí phối hợp, hỗ trợ cả A và B |
+| Quy trình có tool | Google Docs/Sheet/Messenger, Jira/Gate note | Không loại trừ A/B; chưa biết tool nào giải quyết được pain |
+| Trùng lặp dữ liệu | Transcript 2A202603855 trùng nguyên văn với Mock Interview AI | Không dùng làm evidence độc lập cho tới khi xác minh recording |
+
+## 9. Problem Hypothesis mang sang ngày 19
+
+Hypothesis cần tiếp tục kiểm tra:
+
+1. Sau cuộc họp, người dùng có thể mất công xác nhận lại phạm vi, người phụ trách hoặc deadline do thông tin ghi nhận chưa đủ rõ.
+2. Dù thông tin đã rõ, người dùng vẫn có thể gặp khó khăn theo dõi thực thi vì thời gian, nguồn lực, ưu tiên hoặc thay đổi công việc.
+3. Chi phí lớn có thể nằm ở việc theo dõi/nhắc nhở/tổng hợp trạng thái thủ công, không chỉ ở bản ghi cuộc họp.
+
+Problem Hypothesis vẫn ở trạng thái chưa rõ; tiếp tục kiểm tra bằng prototype và event/behavior cụ thể thay vì đánh giá AI theo ý kiến chung.
+
+## 10. Những điều có thể làm sửa hoặc bác bỏ giả thuyết
+
+- Tài liệu/Sheet/Jira đã chứa đủ phạm vi, người phụ trách và deadline; việc hỏi lại hiếm và không gây delay.
+- Tiến độ trễ chủ yếu do năng lực hoặc nguồn lực, không do trạng thái công việc phân tán.
+- Hệ thống nhắc/thống nhất được người dùng chủ động cập nhật và ít tốn công.
+- Recording hoặc transcript chứng minh ba câu chuyện trùng nhau, có sẵn câu trả lời mẫu, hoặc không phải trải nghiệm riêng biệt.
+- Evidence chỉ từ interviewee, không thể hiện pain của người điều phối hoặc ngược lại.
+
+## 11. Solution Parking Lot
+
+| Hướng giải quyết | Hướng AI/Không AI |
 |---|---|
-| Tóm tắt cuộc họp và trích xuất quyết định/nhiệm vụ | AI |
-| Trích xuất người phụ trách và deadline, yêu cầu xác nhận | AI |
-| Bảng công việc chung do thành viên tự cập nhật | Không AI |
-| 5 phút cuối họp để đọc lại và xác nhận đầu việc | Không AI |
-| Mẫu biên bản chuẩn gồm quyết định, việc, người, hạn | Không AI |
-| Công cụ quản lý dự án có phân công và nhắc việc | Có thể không AI |
-
-**Kết luận:** Đây là giả thuyết để kiểm tra, không phải fact hay kết luận validation. Cần ưu tiên câu chuyện gần đây, hành vi, workaround và hậu quả thật.
+| Tóm tắt cuộc họp và trích xuất quyết định | AI |
+| Trích xuất/đề xuất người phụ trách và deadline | AI |
+| Yêu cầu thành viên xác nhận phạm vi trước khi đóng đầu việc | AI hoặc quy trình |
+| Google Sheet/Jira chung để cập nhật trạng thái | Không AI |
+| Mẫu biên bản chuẩn: quyết định – việc – người – hạn | Không AI |
+| 5 phút đọc lại và xác nhận đầu việc cuối họp | Không AI |
+| Nhắc deadline cá nhân và tổng hợp tiến độ | Có thể dùng AI hoặc quy tắc |
