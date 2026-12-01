@@ -1,12 +1,10 @@
-
-
 # K5 Track 1 – Lab ngày 17 | Nhóm BanBiu
 
 **Case:** Case 6 – Meeting notes: Biên bản và chia việc tự động  
 **Repo:** https://github.com/vuongquangthang/K5-Track1-Day17-BanBiu  
 **Thành viên:** xem [TEAM.md](TEAM.md)
 
-> **Trạng thái hồ sơ:** Bản chuẩn bị. Problem framing và Conversation Guide đã có bản nháp. Interview evidence, transcript, recording/consent, Insight Summary cuối cùng và Reflection cá nhân đang chờ dữ liệu thật. Không sử dụng Mock Interview do AI tạo làm bằng chứng người dùng.
+> **Trạng thái hồ sơ:** Đã có notes cho lượt phỏng vấn của Vương Quang Thăng với Hoàng Xuân Thiên theo xác nhận của interviewer. Tuy nhiên, các câu trả lời được báo cáo là trùng nguyên văn với Mock Interview do ChatGPT tạo trước đó; cần đối chiếu recording/ghi chép gốc và khai báo rõ hiện tượng này trước khi xem là evidence độc lập. Recording, consent và transcript gốc vẫn chờ bổ sung/xác minh. Hai lượt phỏng vấn còn lại, Reflection và Insight Summary cuối cùng vẫn chờ dữ liệu thực tế.
 
 ## 1. Case đã chọn
 
@@ -120,32 +118,25 @@ Nếu người tham gia không nhớ tình huống như câu 3, hỏi: “Trong 
 
 ## 4. Insight Summary
 
-**Trạng thái: Đã có ghi chú của một cuộc phỏng vấn.** Phần của Hùng đã có một trường hợp thực tế. Nhóm cần đọc thêm các cuộc phỏng vấn khác trước khi kết luận điều gì lặp lại hoặc giả thuyết A/B phù hợp hơn.
+**Trạng thái: Có một Interview Record do interviewer cung cấp; cần xác minh nguồn gốc bằng chứng.** Interviewer Vương Quang Thăng xác nhận Hoàng Xuân Thiên thực sự tự trả lời và các câu trả lời trùng nguyên văn với kịch bản Mock Interview do ChatGPT tạo trước đó. Đây là điểm trùng khớp bất thường cần minh bạch và đối chiếu với recording/ghi chép gốc. Chưa được coi là pattern hoặc bằng chứng độc lập đã xác minh khi chưa kiểm tra nguồn gốc.
 
 ### Bảng gom evidence
 
-| Thành viên/interviewee | Người dùng đã nói hoặc làm gì? (nguyên văn/sự kiện) | Nhóm hiểu điều đó nghĩa là gì? (diễn giải) | Với giả thuyết A/B: ủng hộ, bác bỏ hay chưa rõ? |
+| Thành viên/interviewee | Người dùng đã nói hoặc làm gì? (theo transcript do interviewer cung cấp) | Nhóm hiểu điều đó nghĩa là gì? (diễn giải) | Với giả thuyết A/B: ủng hộ, bác bỏ hay chưa rõ? |
 |---|---|---|---|
-| Vương Quang Thăng – interviewee mã: chờ bổ sung | Chờ phỏng vấn thật | Chưa diễn giải | Chưa rõ |
-| Nguyễn Mạnh Quy – interviewee mã: chờ bổ sung | Chờ phỏng vấn thật | Chưa diễn giải | Chưa rõ |
-| Nguyễn Xuân Hùng – NAM-01 · Ghi việc sau họp | NAM-01 kể PO (người phụ trách sản phẩm) ghi đầu việc trên Jira sau khi họp. Thành viên mở Jira để xem việc chung và phần mình phụ trách. (Dòng 17–19) | Nhóm đã có một chỗ để xem việc và người phụ trách. Chưa có thông tin cho biết mô tả từng việc đủ rõ đến mức nào. | **A:** Có quy trình ghi việc sẵn. Cần kiểm tra chất lượng thông tin và những lúc phải hỏi lại. |
-| NAM-01 · Theo dõi và kiểm tra công việc | Thành viên xem tiến độ và việc cần làm trong ngày trên Jira. Người tham gia còn mô tả nhóm đồng bộ mã lên GitHub, kiểm tra lỗi và tạo pull request. (Dòng 19–23) | Nhóm vừa kiểm tra trạng thái đầu việc vừa kiểm tra phần đã làm ra. Chưa biết bước nào tốn công nhất. | **B:** Có hoạt động theo dõi tiến độ. Chưa rõ việc theo dõi có làm nhóm mất nhiều công hoặc chậm việc hay không. |
-| NAM-01 · Hỏi lại khi mô tả chưa rõ | NAM-01 nêu ví dụ nếu một mục trên Jira thiếu thông tin hoặc khó hiểu, thành viên sẽ nhắn PO để hỏi cho rõ việc được giao. Người tham gia chưa kể một lần cụ thể. (Dòng 25–27) | Nhắn PO là cách xử lý khi thiếu thông tin. Chưa biết mục nào thường thiếu, mất bao lâu để làm rõ hoặc cách xử lý có làm chậm công việc không. | **A:** Có dấu hiệu cần hỏi sâu về việc làm rõ yêu cầu. Chưa đủ để nói tình trạng này xảy ra thường xuyên. |
-| NAM-01 · Kiểm tra phân công và cập nhật | NAM-01 nêu ví dụ nếu đầu việc được gán sai người thì thành viên báo PO để sửa. Nếu chưa cập nhật tiến độ kịp, thành viên có thể gửi tình trạng cho PO cập nhật giúp. (Dòng 29–31) | PO là đầu mối xử lý thay đổi về người phụ trách và tiến độ trong các tình huống được mô tả. Chưa biết mỗi cách xử lý được dùng bao nhiêu lần. | **A:** Có khả năng cần kiểm tra lại người phụ trách. **B:** Chưa rõ việc nhờ PO cập nhật tạo ra bao nhiêu công việc phụ. |
-| NAM-01 · Một lần lỡ mốc demo | NAM-01 kể một buổi demo với mentor. Nhóm đã làm được một phần giao diện nhưng gặp lỗi khi ghép chức năng. Đến buổi demo, nhóm trình bày được phần backend thô và chưa trình bày được giao diện. (Dòng 33–37) | Đây là một sự việc có hậu quả cụ thể. Nguyên nhân người tham gia nêu là lỗi tích hợp. Chưa hỏi được lỗi phát sinh khi nào hoặc nhóm đã xử lý ra sao. | **A/B:** Lần trễ này chưa chứng minh giao việc thiếu rõ ràng hoặc khó theo dõi tiến độ. Cần xem thêm nguyên nhân kỹ thuật và phối hợp tích hợp. |
-| NAM-01 · Nhiều cách theo dõi và xin hỗ trợ | Ngoài Jira, NAM-01 nói nhóm đọc gate note để xem đang làm đến đâu và còn cần gì. Trong các buổi họp, thành viên cập nhật vướng mắc để nhóm biết ai cần hỗ trợ. (Dòng 39–43) | Jira giúp theo dõi đầu việc. Gate note và cuộc họp giúp nhóm thấy khó khăn và nhu cầu hỗ trợ. Chưa có dữ liệu về việc thông tin giữa các kênh có bị trùng hoặc lệch. | **B:** Nhóm đã có cách theo dõi và trao đổi vướng mắc. Chưa rõ các cách này giúp giảm chậm tiến độ đến mức nào. |
+| Vương Quang Thăng – Hoàng Xuân Thiên (P01) | Kể rằng dùng Google Docs ghi nhiệm vụ/người phụ trách/deadline và Messenger để chia sẻ; có một lần phải nhắn xác nhận phạm vi giao diện, mất khoảng 5 phút; kể một dự án trước có thành viên trễ việc dù nhiệm vụ rõ vì bận ôn thi, nhóm phải chia lại việc. | Quy trình ghi nhận/chia sẻ có thể đã đáp ứng phần lớn nhu cầu; một mơ hồ nhỏ được xử lý nhanh. Trường hợp trễ việc gợi ý nguyên nhân thực thi/khả năng sắp xếp thời gian. | A: dấu hiệu yếu, chưa đủ kết luận. B: có một câu chuyện hỗ trợ. Cần xác minh do transcript trùng nguyên văn với Mock Interview AI. |
+| Nguyễn Mạnh Quy – interviewee mã: chờ bổ sung | Chờ phỏng vấn | Chưa diễn giải | Chưa rõ |
+| Nguyễn Xuân Hùng – interviewee mã: chờ bổ sung | Chờ phỏng vấn | Chưa diễn giải | Chưa rõ |
 
-Nguồn cho sáu dòng của NAM-01: [transcript phỏng vấn](interview/2A202603599-transcript.md) (bản chép tự động). Các câu trên diễn đạt lại nội dung để đối chiếu. Sáu dòng đều đến từ cùng một người. Transcript chưa xác nhận ngày của buổi họp được kể, tần suất hỏi lại hoặc thời gian xử lý.
+### Insight 1–3 (tạm thời, chỉ từ P01 và chờ xác minh)
 
-### Insight 1–3
-
-- **Insight 1:** Chờ evidence thật. Cần kèm ít nhất một câu nói nguyên văn hoặc hành vi quan sát/được kể cụ thể.
-- **Insight 2:** Chờ evidence thật. Không suy ra pattern từ một trường hợp đơn lẻ.
-- **Insight 3:** Chờ evidence thật. Ghi cả bằng chứng trái với giả thuyết ban đầu nếu có.
+- **Insight tạm 1:** P01 được ghi nhận là đang dùng Google Docs kết hợp Messenger để ghi nhận và chia sẻ nhiệm vụ. Evidence: “Mình là người điều phối nên có ghi chú trong Google Docs.” Cần đối chiếu recording vì câu trả lời trùng nguyên văn với Mock Interview AI.
+- **Insight tạm 2:** Một nhiệm vụ chưa rõ phạm vi được xác nhận lại qua tin nhắn; người trả lời ước tính mất khoảng 5 phút. Evidence: “Chắc khoảng 5 phút thôi. Không quá lâu, vì bạn ấy cũng trả lời nhanh.” Chưa đủ để kết luận pain đáng kể.
+- **Insight tạm 3:** Có một trường hợp công việc chậm dù nhiệm vụ/deadline đã rõ, do thành viên bận ôn thi và nhóm phải chia lại việc. Evidence: “...nếu người nhận việc không có thời gian làm thì vẫn bị chậm như thường.” Điều này gợi ý cần kiểm tra giả thuyết B.
 
 ### Đánh giá giả thuyết
 
-**Chưa đủ bằng chứng.** Cần so sánh các tình huống, hành vi, workaround và hậu quả từ những cuộc phỏng vấn độc lập. Không tuyên bố “validated” sau ba cuộc phỏng vấn.
+**Chưa đủ bằng chứng.** Trong một câu chuyện được báo cáo, B có dấu hiệu được hỗ trợ hơn A; tuy nhiên, nội dung trùng nguyên văn với Mock Interview AI và chưa có recording được đối chiếu. Chưa có hai interviewee độc lập còn lại để tìm pattern. Không tuyên bố “validated”.
 
 ### Ẩn số cần kiểm tiếp
 
@@ -188,7 +179,7 @@ Mỗi thành viên tự hoàn thành sau lượt phỏng vấn do chính mình t
 
 - AI có thể mặc định người điều phối là actor có pain chính; nhóm cần kiểm tra thêm góc nhìn của thành viên nhận nhiệm vụ.
 - AI có thể đề xuất các workaround hoặc hậu quả chưa xảy ra; chỉ ghi chúng là evidence nếu interviewee thực sự kể.
-- Kịch bản Mock Interview do AI tạo là dữ liệu tổng hợp để luyện tập, **không phải phỏng vấn thật**. Không đưa nội dung, quote, tên nhân vật giả định hoặc con số trong kịch bản vào Interview Record/Insight Summary như evidence.
+- AI đã tạo một kịch bản Mock Interview trước khi interviewer cung cấp transcript cuộc phỏng vấn với Hoàng Xuân Thiên. Interviewer sau đó xác nhận interviewee tự trả lời trùng nguyên văn với kịch bản. Vì sự trùng khớp này bất thường, nhóm phải công khai trong hồ sơ, đối chiếu recording/ghi chép gốc và kiểm tra xem interviewee có được tiếp xúc với kịch bản hay câu trả lời mẫu trước đó không. Chưa sử dụng nội dung này như evidence độc lập đã xác minh cho đến khi hoàn tất kiểm tra nguồn gốc.
 - Nhóm phải tự đối chiếu transcript/recording thật, tách fact khỏi interpretation và cập nhật hoặc bác bỏ giả thuyết khi có evidence trái chiều.
 - Reflection là trải nghiệm cá nhân của từng thành viên; không dùng AI viết thay.
 
@@ -204,10 +195,11 @@ Hồ sơ phỏng vấn nằm trong [thư mục interview](interview/). Mỗi b�
 - [x] Case 6 đã được chọn và mô tả.
 - [x] Problem Hypothesis Brief có bản nháp.
 - [x] Conversation Guide có bản nháp.
-- [ ] Ba cuộc phỏng vấn thật hoàn thành.
-- [ ] Có consent và recording/đường dẫn recording hợp lệ.
-- [ ] Có transcript trung thực của từng cuộc phỏng vấn.
-- [ ] Insight Summary được cập nhật bằng evidence thật.
+- [ ] Hoàn tất kiểm tra nguồn gốc và đối chiếu recording/ghi chép của lượt Vương Quang Thăng – Hoàng Xuân Thiên; xác nhận consent.
+- [ ] Hai cuộc phỏng vấn còn lại của Nguyễn Mạnh Quy và Nguyễn Xuân Hùng hoàn thành.
+- [ ] Có consent và recording/đường dẫn recording hợp lệ cho từng lượt có ghi âm.
+- [ ] Có transcript trung thực của từng cuộc phỏng vấn, không chép lại Mock Interview.
+- [ ] Insight Summary được cập nhật sau khi xem xét cả ba nguồn độc lập.
 - [ ] Ba Reflection cá nhân được hoàn thành.
 - [x] AI Support Log có bản khai báo ban đầu; cần nhóm xác nhận người sử dụng.
 
