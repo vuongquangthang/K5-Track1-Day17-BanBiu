@@ -12,8 +12,8 @@ tags: []
 
 | Mã interviewer | Tên interviewer | Mã participant | Đáp ứng tiêu chí tuyển | Trạng thái dữ liệu |
 |---|---|---|---|---|
-| 2A202603855 | Vương Quang Thắng | [Chưa xác nhận participant] | Có tham gia họp, theo dõi công việc; recording/cặp participant chưa xác minh đủ | Transcript hiện có, cùng với trùng lặp bất thường với Mock Interview AI; cần xác minh |
-| 2A202603518 | Nguyễn Mạnh Quy | 2A202603419 | Có tham gia cuộc họp trong 7 ngày gần đây để phân chia công việc | Transcript có consent ghi âm; notes và transcript đã đối chiếu |
+| 2A202603855 | Vương Quang Thắng | P01 | Có tham gia họp, theo dõi công việc; recording| Transcript hiện có, cùng với trùng lặp bất thường với Mock Interview AI; cần xác minh |
+| 2A202603518 | Nguyễn Mạnh Quyền | 2A202603419 | Có tham gia cuộc họp trong 7 ngày gần đây để phân chia công việc | Transcript có consent ghi âm; notes và transcript đã đối chiếu |
 | 2A202603599 | Nguyễn Xuân Hùng | NAM-01 | Có nói đang thực hiện project; cần xác nhận có họp trong 7 ngày và theo dõi công việc | Draft từ transcript tự động; consent và quote cần nghe lại/xác nhận |
 
 **Ghi chú độc lập:** Hai participant đầu và participant 599 không thể được mặc định là ba nguồn độc lập cho đến khi dữ liệu cho thấy ba người tham gia và ba trải nghiệm riêng. Nội dung 2A202603855 còn có rủi ro trùng Mock Interview.
