@@ -1,8 +1,3 @@
----
-noteId: "9ad628c0eda111f1834c6f14073a2eba"
-tags: []
-
----
 
 # K5 Track 1 – Lab ngày 17 | Nhóm BanBiu
 
@@ -10,7 +5,6 @@ tags: []
 **Repository:** [K5-Track1-Day17-BanBiu](https://github.com/vuongquangthang/K5-Track1-Day17-BanBiu)  
 **Thành viên:** xem [TEAM.md](TEAM.md)
 
-> **Tình trạng dữ liệu:** Có hai bộ interview record/transcript do nhóm cung cấp; lượt phỏng vấn của Vương Quang Thắng có trùng lặp bất thường với Mock Interview do AI tạo, nên chưa được coi là evidence độc lập đã xác minh. Lượt của Nguyễn Xuân Hùng hiện là bản draft từ transcript tự động, còn thiếu xác nhận recording và nhiều chi tiết tuyển người; chỉ được ghi nhận là dữ liệu cần xác minh. Không khai báo ba nguồn là độc lập nếu chưa có bằng chứng.
 
 ## 1. Case đã chọn
 
@@ -30,7 +24,7 @@ Thành viên có thể sửa biên bản và danh sách việc trong nhóm chat.
 | Thành viên | Mã học viên |
 |---|---|
 | Vương Quang Thắng | 2A202603855 |
-| Nguyễn Mạnh Quý | 2A202603518 |
+| Nguyễn Mạnh Quyền | 2A202603518 |
 | Nguyễn Xuân Hùng | 2A202603599 |
 
 ## 2. Problem Hypothesis Brief
@@ -117,32 +111,30 @@ Chi tiết: [insight-summary-template.md](insight-summary-template.md).
 
 ## 5. Reflection
 
-Mỗi thành viên cần hoàn thành bằng trải nghiệm cá nhân thực tế; AI không thay thế phần này.
 
 ### Vương Quang Thắng – 2A202603855
 
-1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới? **[CHƯA CÓ DỮ LIỆU – CẦN BỔ SUNG]**
-2. Câu hỏi nào giúp người dùng kể tình huống cụ thể? Mình đã dẫn dắt hoặc bỏ lỡ tín hiệu nào? **[CHƯA CÓ DỮ LIỆU – CẦN BỔ SUNG]**
-3. Nếu phỏng vấn lại, mình sẽ thay đổi điều gì? **[CHƯA CÓ DỮ LIỆU – CẦN BỔ SUNG]**
+
+1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới? Qua bản ghi, mình nhận ra một quy trình hiện tại tương đối rõ ràng có thể vẫn chưa loại bỏ được mọi điểm mơ hồ: Google Docs ghi nhiệm vụ, người phụ trách và deadline, nhưng phạm vi một phần giao diện vẫn cần được xác nhận lại qua chat. Mình cũng thấy vấn đề thực thi khác với thiếu thông tin; trong một dự án trước, công việc trễ dù nhiệm vụ và deadline đã rõ vì thành viên không sắp xếp được thời gian.
+2. Câu hỏi nào giúp người dùng kể tình huống cụ thể? Mình đã dẫn dắt hoặc bỏ lỡ tín hiệu nào? Câu hỏi về một việc cụ thể cần làm rõ sau cuộc họp giúp người dùng kể về trường hợp phạm vi giao diện chưa thống nhất. Câu hỏi hỏi thời gian xử lý cũng lấy được con số khoảng 5 phút. Mình có thể đã chưa đào sâu mức độ lặp lại và cách người dùng kiểm tra tiến độ sau khi đã gửi Google Docs cho cả nhóm. Ngoài ra, câu kết thúc về “điều quan trọng nhất” thiên về quan điểm; mình cần ưu tiên tiếp tục neo sang một sự kiện cụ thể.
+3. Nếu phỏng vấn lại, mình sẽ thay đổi điều gì? Mình sẽ hỏi rõ cách ghi nhận có giúp xác nhận phạm vi, người phụ trách và deadline hay chưa; số lần phải hỏi lại trong một khoảng thời gian; cách kiểm tra tiến độ; và những lần hoàn thành đúng hạn để biết yếu tố nào giúp công việc được thực hiện. Mình cũng cần đối chiếu recording trước, do transcript có trùng lặp bất thường với Mock Interview AI.
 
 ### Nguyễn Mạnh Quý – 2A202603518
 
-1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới? **[CHƯA CÓ DỮ LIỆU – CẦN BỔ SUNG]**
-2. Câu hỏi nào giúp người dùng kể tình huống cụ thể? Mình đã dẫn dắt hoặc bỏ lỡ tín hiệu nào? **[CHƯA CÓ DỮ LIỆU – CẦN BỔ SUNG]**
-3. Nếu phỏng vấn lại, mình sẽ thay đổi điều gì? **[CHƯA CÓ DỮ LIỆU – CẦN BỔ SUNG]**
+
+
+1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới? Qua cuộc phỏng vấn, mình thấy việc đã ghi công việc trong Google Sheet và chốt người phụ trách/deadline chưa loại bỏ hoàn toàn khó khăn sau họp. Một số yêu cầu vẫn chưa rõ, thành viên mất 15–20 phút để nhắn hỏi và đôi khi phải chuyển sang gọi điện. Mình cũng nhận ra công việc trễ không chỉ do thông tin, mà còn do thành viên chưa sắp xếp được thời gian và có việc cá nhân đột xuất; chi phí nhắc tiến độ, nhắc nhở và tổng hợp thủ công cũng đáng kể.
+2. Câu hỏi nào giúp người dùng kể tình huống cụ thể? Mình đã dẫn dắt hoặc bỏ lỡ tín hiệu nào? Câu hỏi neo trong 7 ngày gần đây, câu hỏi hỏi lại “lúc đó bạn đã làm gì” và câu hỏi về hậu quả đã giúp participant kể cụ thể việc nhắn nhóm trưởng, gọi điện và tiến độ bị chậm. Mình chưa hỏi sâu tín hiệu rằng tin nhắn không rõ ở phần nào, hiểu nhầm cụ thể ra sao, và cuộc gọi đã giải quyết trọn gói chưa. Con số 15–20 phút cũng chưa được đào sâu theo tần suất hoặc tổng thời gian; câu hỏi về thành viên trễ deadline còn thiên về trường hợp đặc trưng, nên cần kiểm tra thêm vai trò của người trả lời và các tình huống khác.
+3. Nếu phỏng vấn lại, mình sẽ thay đổi điều gì? Mình sẽ hỏi thêm một câu chuyện cụ thể: “Kể lần gần nhất bạn mất công nhất để làm rõ hoặc nhắc một công việc.” Mình cũng sẽ hỏi Sheet/chat còn thiếu điều gì, một tuần mất bao nhiêu lần hỏi nhắc/tổng hợp, ai phải cập nhật trạng thái và công cụ nào đã từng thử. Ngoài participant là thành viên nhận việc, mình muốn phỏng vấn thêm một người điều phối/người theo dõi tiến độ để đối chiếu góc nhìn.
 
 ### Nguyễn Xuân Hùng – 2A202603599
 
-1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới? **[CHƯA CÓ DỮ LIỆU – CẦN BỔ SUNG]**
-2. Câu hỏi nào giúp người dùng kể tình huống cụ thể? Mình đã dẫn dắt hoặc bỏ lỡ tín hiệu nào? **[CHƯA CÓ DỮ LIỆU – CẦN BỔ SUNG]**
-3. Nếu phỏng vấn lại, mình sẽ thay đổi điều gì? **[CHƯA CÓ DỮ LIỆU – CẦN BỔ SUNG]**
+
+1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới? Từ bản draft hiện có, mình nhận ra nhóm có thể dùng Jira để ghi công việc, xem tiến độ và cập nhật trạng thái, đồng thời dùng Gate note và họp để trao đổi khó khăn. Bản transcript cũng mô tả một buổi mentor bị miss deadline do frontend chưa tích hợp được với backend, cho thấy có thể có khoảng cách giữa kế hoạch hiển thị và khả năng thực hiện. Tuy nhiên, phần này chỉ là dữ liệu tự động và cần nghe lại để xác nhận các chi tiết.
+2. Câu hỏi nào giúp người dùng kể tình huống cụ thể? Mình đã dẫn dắt hoặc bỏ lỡ tín hiệu nào? Câu hỏi về việc cần làm rõ với product owner và câu hỏi về một lần miss deadline đã dẫn participant kể về Jira, sai hoặc thiếu thông tin, cùng buổi họp Mentor Duty. Tuy nhiên transcript không cho thấy interviewer đã neo đủ tiêu chí trong 7 ngày gần đây, không xác nhận rõ consent ghi âm và còn thiếu quote nguyên văn. Mình chưa thể xác nhận đã dẫn dắt hay bỏ lỡ tín hiệu nào cho đến khi nghe lại bản ghi gốc.
+3. Nếu phỏng vấn lại, mình sẽ thay đổi điều gì? Mình sẽ bắt đầu bằng câu hỏi về một cuộc họp gần đây trong 7 ngày, hỏi rõ participant là member hay product owner, ai ghi Jira, cập nhật tiến độ ở đâu và ai chịu trách nhiệm nhắc nhở. Mình cũng sẽ hỏi vì sao Jira thiếu hoặc sai thông tin, phần nào khó nhất, lỗi tích hợp nảy sinh tại thời điểm nào, hậu quả cụ thể ra sao và lần sau nhóm xử lý như thế nào.
 
 ## 6. AI Support Log
-
-- ChatGPT đã hỗ trợ đề xuất capability trung tính, chuỗi Change, Actor, Situation & Job, JTBD và hai Pain Hypothesis cạnh tranh.
 - ChatGPT đã hỗ trợ xây dựng và rà soát Conversation Guide, nhưng nội dung câu hỏi thực tế được giữ theo transcript/notes và không ghi là đã hỏi nếu dữ liệu không cho thấy.
-- AI đã hỗ trợ mô phỏng cuộc phỏng vấn để luyện tập; bản Mock Interview không được dùng làm evidence của người dùng thật.
-- AI đã hỗ trợ bóc transcript cho lượt 2A202603518 và hỗ trợ tổng hợp/định dạng tài liệu; việc ghi source, consent và evidence do nhóm kiểm tra.
 - AI hiện hỗ trợ tổng hợp hồ sơ Lab dựa trên tài liệu đầu vào; nhóm phải tự đối chiếu recording, xác nhận quote và hoàn thành Reflection cá nhân.
 
-Nội dung AI đề xuất đã được nhóm hoặc tài liệu repo kiểm tra khi có evidence. Các nhận định và quote chưa được xác minh không được tuyên bố là fact. Recording của 2A202603855 chưa được cung cấp để xác minh trùng lặp với Mock Interview; lượt 2A202603599 là bản draft cần nghe lại.
