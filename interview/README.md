@@ -12,4 +12,4 @@ Người tham gia đã đồng ý tham gia phỏng vấn. Thời điểm buổi 
 - [Ghi chú phỏng vấn](2A202603599-notes.md)
 - [Transcript tự động cần nghe đối chiếu](2A202603599-transcript.md)
 
-File ghi âm được giữ cục bộ. ChatGPT hỗ trợ soạn phần tóm tắt. Reflection do người phỏng vấn tự viết.
+[Bản ghi phỏng vấn M4A](2A202603599-recording.m4a). ChatGPT hỗ trợ soạn phần tóm tắt. Reflection do người phỏng vấn tự viết.
