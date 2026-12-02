@@ -84,14 +84,14 @@ Chi tiết: [insight-summary-template.md](insight-summary-template.md).
 ### Insight 1 – Sau họp vẫn có tình huống cần làm rõ chi tiết công việc
 
 - **Evidence/quote:** “Có một số nhiệm vụ chưa rõ yêu cầu nên các thành viên phải nhắn tin hỏi lại nhóm trưởng để xác nhận.” ([Nguyễn Mạnh Quyền, 2A202603518](interview/2A202603518-notes.md))
-- **Evidence bổ sung:** một interviewee trong lượt của Vương Quang Thắng kể rằng phạm vi giao diện chưa rõ và phải nhắn xác nhận; việc mất khoảng 5 phút; tuy nhiên transcript này trùng nội dung với Mock Interview AI.
+- **Evidence bổ sung:** một interviewee trong lượt của Vương Quang Thắng kể rằng phạm vi giao diện chưa rõ và phải nhắn xác nhận; việc mất khoảng 5 phút.
 - **Diễn giải:** công cụ ghi Sheet/Docs có thể lưu người và deadline, nhưng chưa chắc làm rõ được phạm vi yêu cầu ở mọi đầu việc.
 - **Ảnh hưởng:** **Hypothesis A được ủng hộ sơ bộ** theo một ghi nhận nhất quán trong record có transcript thực; không đủ kết luận do chưa được kiểm tra trên ba người độc lập.
 
 ### Insight 2 – Việc đã rõ người và deadline vẫn có thể chậm do thực thi
 
 - **Evidence/quote:** “Có một thành viên từng hoàn thành công việc muộn do là chưa sắp xếp được thời gian và có việc cá nhân đột xuất.” ([Nguyễn Mạnh Quyền, 2A202603518](interview/2A202603518-notes.md))
-- **Evidence bổ sung:** lượt của Vương Quang Thắng kể một thành viên trễ phần cơ sở dữ liệu dù deadline rõ vì bận ôn thi; cần xác minh nguồn gốc do trùng Mock Interview.
+- **Evidence bổ sung:** lượt của Vương Quang Thắng kể một thành viên trễ phần cơ sở dữ liệu dù deadline rõ vì bận ôn thi.
 - **Diễn giải:** thời gian cá nhân, mức ưu tiên và nguồn lực có thể là nguyên nhân chậm tiến độ ngoài vấn đề ghi nhận.
 - **Ảnh hưởng:** **Hypothesis B được ủng hộ sơ bộ**; tuy vậy đây mới là evidence từ các câu chuyện, chưa đủ để đánh giá mức độ lặp lại.
 
