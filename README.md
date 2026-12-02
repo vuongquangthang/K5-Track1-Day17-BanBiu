@@ -119,7 +119,7 @@ Chi tiết: [insight-summary-template.md](insight-summary-template.md).
 2. Câu hỏi nào giúp người dùng kể tình huống cụ thể? Mình đã dẫn dắt hoặc bỏ lỡ tín hiệu nào? Câu hỏi về một việc cụ thể cần làm rõ sau cuộc họp giúp người dùng kể về trường hợp phạm vi giao diện chưa thống nhất. Câu hỏi hỏi thời gian xử lý cũng lấy được con số khoảng 5 phút. Mình có thể đã chưa đào sâu mức độ lặp lại và cách người dùng kiểm tra tiến độ sau khi đã gửi Google Docs cho cả nhóm. Ngoài ra, câu kết thúc về “điều quan trọng nhất” thiên về quan điểm; mình cần ưu tiên tiếp tục neo sang một sự kiện cụ thể.
 3. Nếu phỏng vấn lại, mình sẽ thay đổi điều gì? Mình sẽ hỏi rõ cách ghi nhận có giúp xác nhận phạm vi, người phụ trách và deadline hay chưa; số lần phải hỏi lại trong một khoảng thời gian; cách kiểm tra tiến độ; và những lần hoàn thành đúng hạn để biết yếu tố nào giúp công việc được thực hiện. Mình cũng cần đối chiếu recording trước, do transcript có trùng lặp bất thường với Mock Interview AI.
 
-### Nguyễn Mạnh Quý – 2A202603518
+### Nguyễn Mạnh Quyền – 2A202603518
 
 
 
