@@ -1,3 +1,9 @@
+---
+noteId: "b40ebe80eec111f1b47f9f060808cfc4"
+tags: []
+
+---
+
 # Đặc tả & Ghi chú kiểm thử – Option 1 (Nguyễn Mạnh Quyền – 2A202603518)
 
 **Prototype chạy trực tiếp:** [option-1.html](option-1.html) (mở bằng trình duyệt, không cần backend)
