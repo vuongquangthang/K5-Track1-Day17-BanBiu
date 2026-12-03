@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { FileText } from 'lucide-react';
+import { Check, FileText, ListTodo, Plus } from 'lucide-react';
 import { AICheckerPanel } from './components/AICheckerPanel';
 import { TaskForm } from './components/TaskForm';
 import { TaskList } from './components/TaskList';
@@ -20,9 +20,20 @@ export default function App() {
   });
 
   const [editingTask, setEditingTask] = useState<TaskItem | null>(null);
+  const [isComposerOpen, setIsComposerOpen] = useState<boolean>(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      const parsed = saved ? (JSON.parse(saved) as TaskItem[]) : [];
+      return parsed.length === 0;
+    } catch {
+      return true;
+    }
+  });
   const [findings, setFindings] = useState<AIFinding[]>([]);
   const [hasChecked, setHasChecked] = useState(false);
   const [isChecking, setIsChecking] = useState(false);
+  const [isStale, setIsStale] = useState(false);
+  const [highlightedNotes, setHighlightedNotes] = useState<number[]>([]);
 
   useEffect(() => {
     try {
@@ -41,6 +52,7 @@ export default function App() {
         )
       );
       setEditingTask(null);
+      setIsComposerOpen(false);
     } else {
       const newTask: TaskItem = {
         ...data,
@@ -50,6 +62,7 @@ export default function App() {
       };
       setTasks((prev) => [...prev, newTask]);
     }
+    if (hasChecked) setIsStale(true);
   }
 
   function handleDeleteTask(taskId: string) {
@@ -57,7 +70,9 @@ export default function App() {
     setFindings((prev) => prev.filter((f) => f.taskId !== taskId));
     if (editingTask?.id === taskId) {
       setEditingTask(null);
+      setIsComposerOpen(false);
     }
+    if (hasChecked) setIsStale(true);
   }
 
   function handleRunCheck() {
@@ -67,15 +82,20 @@ export default function App() {
       const results = runSimulatedAICheck(tasks);
       setFindings(results);
       setHasChecked(true);
+      setIsStale(false);
       setIsChecking(false);
-    }, 350);
+    }, 300);
+  }
+
+  function handleStartEdit(task: TaskItem) {
+    setEditingTask(task);
+    setIsComposerOpen(true);
   }
 
   function handleEditFromFinding(taskId: string) {
     const found = tasks.find((t) => t.id === taskId);
     if (found) {
-      setEditingTask(found);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      handleStartEdit(found);
     }
   }
 
@@ -124,106 +144,163 @@ export default function App() {
     (f) => f.verdict !== 'Có căn cứ' && f.resolution === 'pending'
   ).length;
 
-  let overallStatus = 'Chưa có công việc';
-  if (tasks.length > 0 && !hasChecked) {
-    overallStatus = 'Chưa kiểm tra AI';
-  } else if (hasChecked && activeWarningsCount > 0) {
-    overallStatus = `Cần xem xét (${activeWarningsCount} cảnh báo)`;
-  } else if (hasChecked && activeWarningsCount === 0) {
-    overallStatus = 'Đã rà soát';
-  }
+  const step1Done = tasks.length > 0;
+  const step2Done = hasChecked && !isStale;
+  const step3Done = hasChecked && activeWarningsCount === 0 && !isStale;
 
   return (
-    <div className="app-shell">
-      <header className="app-header">
-        <div className="header-top">
-          <div>
-            <div className="brand-row">
-              <span className="brand-logo">B</span>
-              <span className="brand-name">BanBiu</span>
-              <span className="option-badge">
-                Option 2 – User-led + AI hỗ trợ kiểm tra
-              </span>
+    <div className="workbench">
+      <header className="topbar">
+        <div className="topbar-row">
+          <div className="brand-group">
+            <span className="brand-mark">B</span>
+            <h1 className="brand-title">BanBiu</h1>
+            <div className="meeting-context">
+              <span>Cuộc họp:</span>
+              <strong>{MEETING_TITLE}</strong>
             </div>
-            <h1 className="meeting-title">Cuộc họp: {MEETING_TITLE}</h1>
-            <p className="meeting-desc">
-              Người điều phối tự tạo và quản lý danh sách công việc sau cuộc họp. AI chỉ kiểm tra khi được yêu cầu và không tự ý thay đổi dữ liệu.
-            </p>
           </div>
+          <span className="role-pill">
+            Option 2 · Bạn tự tạo việc, AI chỉ kiểm tra khi được yêu cầu
+          </span>
         </div>
 
-        <div className="stats-grid">
-          <div className="stat-card">
-            <div className="stat-label">Công việc đã tạo</div>
-            <div className="stat-value">{tasks.length}</div>
-          </div>
-          <div className="stat-card">
-            <div className="stat-label">Cảnh báo sau kiểm tra</div>
-            <div className="stat-value">
-              {hasChecked ? activeWarningsCount : '—'}
+        <div className="flow-strip" aria-label="Quy trình làm việc Option 2">
+          <div className={`flow-step ${step1Done ? 'is-done' : 'is-active'}`}>
+            <span className="step-num">
+              {step1Done ? <Check size={13} strokeWidth={2} /> : '1'}
+            </span>
+            <div>
+              <p className="step-title">Xem Meeting Notes gốc</p>
+              <p className="step-desc">5 ghi chú tham chiếu ở cột trái</p>
             </div>
           </div>
-          <div className="stat-card">
-            <div className="stat-label">Trạng thái danh sách</div>
-            <div className="stat-value" style={{ fontSize: 15 }}>
-              {overallStatus}
+
+          <div
+            className={`flow-step ${
+              step2Done ? 'is-done' : tasks.length > 0 || !step1Done ? 'is-active' : ''
+            }`}
+          >
+            <span className="step-num">
+              {step2Done ? <Check size={13} strokeWidth={2} /> : '2'}
+            </span>
+            <div>
+              <p className="step-title">
+                Tự tạo danh sách việc ({tasks.length})
+              </p>
+              <p className="step-desc">Bạn chủ động nhập, sửa hoặc xóa</p>
+            </div>
+          </div>
+
+          <div
+            className={`flow-step ${
+              step3Done ? 'is-done' : hasChecked ? 'is-active' : ''
+            }`}
+          >
+            <span className="step-num">
+              {step3Done ? <Check size={13} strokeWidth={2} /> : '3'}
+            </span>
+            <div>
+              <p className="step-title">
+                Kiểm tra bằng AI{' '}
+                {hasChecked ? `(${activeWarningsCount} cảnh báo)` : '(Chưa chạy)'}
+              </p>
+              <p className="step-desc">Rà soát điểm mơ hồ và tự quyết định sửa</p>
             </div>
           </div>
         </div>
       </header>
 
-      <main className="main-grid">
-        <div className="left-col">
-          <section className="card">
-            <div className="card-header">
-              <div>
-                <h2 className="card-title">
-                  <FileText size={17} color="#2563eb" />
-                  Meeting Notes gốc (Tham chiếu)
-                </h2>
-                <p className="card-subtitle">
-                  Dữ liệu giả lập chuẩn của nhóm – dùng để đối chiếu khi tạo và kiểm tra công việc.
-                </p>
-              </div>
+      <main className="workspace-grid">
+        <section className="pane pane-sticky" aria-label="Meeting Notes gốc">
+          <div className="pane-header">
+            <div>
+              <h2 className="pane-title">
+                <FileText size={16} strokeWidth={1.5} />
+                1. Meeting Notes gốc
+              </h2>
+              <p className="pane-subtitle">
+                Nguồn đối chiếu khi tạo và kiểm tra công việc
+              </p>
             </div>
-            <ol className="notes-list">
-              {MEETING_NOTES_FIXTURE.map((note) => (
-                <li key={note.id}>{note.text}</li>
-              ))}
-            </ol>
-          </section>
+          </div>
 
-          <TaskForm
-            editingTask={editingTask}
-            onSave={handleSaveTask}
-            onCancelEdit={() => setEditingTask(null)}
-          />
+          <ol className="notes-list">
+            {MEETING_NOTES_FIXTURE.map((note) => {
+              const isHighlighted = highlightedNotes.includes(note.id);
+              return (
+                <li
+                  key={note.id}
+                  className={`note-item ${isHighlighted ? 'is-highlighted' : ''}`}
+                >
+                  <span className="note-index">#{note.id}</span>
+                  <span>{note.text}</span>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+
+        <section className="pane" aria-label="Danh sách công việc của bạn">
+          <div className="pane-header">
+            <div>
+              <h2 className="pane-title">
+                <ListTodo size={16} strokeWidth={1.5} />
+                2. Công việc của bạn ({tasks.length})
+              </h2>
+              <p className="pane-subtitle">
+                Mọi chỉnh sửa đều do bạn chủ động thực hiện
+              </p>
+            </div>
+            {!isComposerOpen && (
+              <button
+                type="button"
+                className="btn btn-secondary"
+                onClick={() => {
+                  setEditingTask(null);
+                  setIsComposerOpen(true);
+                }}
+              >
+                <Plus size={15} strokeWidth={1.5} />
+                Thêm công việc
+              </button>
+            )}
+          </div>
+
+          {isComposerOpen && (
+            <TaskForm
+              editingTask={editingTask}
+              onSave={handleSaveTask}
+              onCancel={() => {
+                setEditingTask(null);
+                setIsComposerOpen(false);
+              }}
+            />
+          )}
 
           <TaskList
             tasks={tasks}
+            editingTaskId={editingTask?.id}
             findings={findings}
-            onEdit={(task) => {
-              setEditingTask(task);
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }}
+            onEdit={handleStartEdit}
             onDelete={handleDeleteTask}
           />
-        </div>
+        </section>
 
-        <div className="right-col">
-          <AICheckerPanel
-            tasks={tasks}
-            findings={findings}
-            hasChecked={hasChecked}
-            isChecking={isChecking}
-            onRunCheck={handleRunCheck}
-            onEditTask={handleEditFromFinding}
-            onResolveFinding={handleResolveFinding}
-            onIgnoreFinding={handleIgnoreFinding}
-            onApplySuggestion={handleApplySuggestion}
-            onFeedback={handleFeedback}
-          />
-        </div>
+        <AICheckerPanel
+          tasks={tasks}
+          findings={findings}
+          hasChecked={hasChecked}
+          isChecking={isChecking}
+          isStale={isStale}
+          onRunCheck={handleRunCheck}
+          onEditTask={handleEditFromFinding}
+          onResolveFinding={handleResolveFinding}
+          onIgnoreFinding={handleIgnoreFinding}
+          onApplySuggestion={handleApplySuggestion}
+          onFeedback={handleFeedback}
+          onHoverNotes={setHighlightedNotes}
+        />
       </main>
     </div>
   );

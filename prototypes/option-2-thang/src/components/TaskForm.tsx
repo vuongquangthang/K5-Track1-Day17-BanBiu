@@ -6,7 +6,7 @@ import { TaskItem, TaskStatus } from '../types';
 interface TaskFormProps {
   editingTask: TaskItem | null;
   onSave: (data: Omit<TaskItem, 'id' | 'createdAt' | 'updatedAt'>) => void;
-  onCancelEdit: () => void;
+  onCancel: () => void;
 }
 
 const STATUS_OPTIONS: TaskStatus[] = [
@@ -19,7 +19,7 @@ const STATUS_OPTIONS: TaskStatus[] = [
 export const TaskForm: React.FC<TaskFormProps> = ({
   editingTask,
   onSave,
-  onCancelEdit,
+  onCancel,
 }) => {
   const [title, setTitle] = useState('');
   const [assignee, setAssignee] = useState('');
@@ -87,16 +87,20 @@ export const TaskForm: React.FC<TaskFormProps> = ({
   }
 
   return (
-    <section className="card">
-      <div className="card-header">
-        <div>
-          <h2 className="card-title">
-            {editingTask ? 'Chỉnh sửa công việc' : 'Tự tạo công việc mới'}
-          </h2>
-          <p className="card-subtitle">
-            Người điều phối tự nhập và quản lý danh sách công việc. AI không tự tạo danh sách.
-          </p>
-        </div>
+    <div className="task-composer">
+      <div className="composer-title">
+        <span>{editingTask ? 'Đang chỉnh sửa công việc' : 'Nhập công việc mới'}</span>
+        {editingTask && (
+          <button
+            type="button"
+            className="btn btn-ghost btn-sm"
+            onClick={onCancel}
+            aria-label="Đóng khung chỉnh sửa"
+          >
+            <X size={14} strokeWidth={1.5} />
+            Hủy
+          </button>
+        )}
       </div>
 
       <form onSubmit={handleSubmit} noValidate>
@@ -127,7 +131,7 @@ export const TaskForm: React.FC<TaskFormProps> = ({
               id="task-assignee"
               className="form-input"
               type="text"
-              placeholder="Ví dụ: Lan, Minh, Hùng, Nhóm trưởng"
+              placeholder="Lan, Minh, Hùng, Nhóm trưởng"
               value={assignee}
               onChange={(e) => setAssignee(e.target.value)}
             />
@@ -159,7 +163,7 @@ export const TaskForm: React.FC<TaskFormProps> = ({
               id="task-start"
               className="form-input"
               type="text"
-              placeholder="Để trống nếu chưa xác định"
+              placeholder="Để trống nếu chưa chốt"
               value={startDate}
               onChange={(e) => setStartDate(e.target.value)}
             />
@@ -173,7 +177,7 @@ export const TaskForm: React.FC<TaskFormProps> = ({
               id="task-deadline"
               className="form-input"
               type="text"
-              placeholder="Ví dụ: Trước ngày 10/12 hoặc Dự kiến ngày 12/12"
+              placeholder="Trước ngày 10/12, Dự kiến 12/12..."
               value={deadline}
               onChange={(e) => setDeadline(e.target.value)}
             />
@@ -181,7 +185,7 @@ export const TaskForm: React.FC<TaskFormProps> = ({
 
           <div className="form-group full">
             <label className="form-label" htmlFor="task-note">
-              Điều kiện thực hiện / Ghi chú bổ sung
+              Điều kiện thực hiện / Ghi chú
             </label>
             <textarea
               id="task-note"
@@ -196,26 +200,19 @@ export const TaskForm: React.FC<TaskFormProps> = ({
 
         <div className="form-actions">
           <button type="submit" className="btn btn-primary">
-            {editingTask ? <Save size={15} /> : <Plus size={15} />}
-            {editingTask ? 'Lưu thay đổi' : 'Thêm công việc'}
+            {editingTask ? <Save size={15} strokeWidth={1.5} /> : <Plus size={15} strokeWidth={1.5} />}
+            {editingTask ? 'Lưu thay đổi' : 'Thêm vào danh sách'}
           </button>
-          {editingTask && (
-            <button
-              type="button"
-              className="btn btn-secondary"
-              onClick={onCancelEdit}
-            >
-              <X size={15} />
-              Hủy chỉnh sửa
-            </button>
-          )}
+          <button type="button" className="btn btn-secondary" onClick={onCancel}>
+            Đóng
+          </button>
         </div>
       </form>
 
       {!editingTask && (
-        <div className="preset-bar">
+        <div className="preset-drawer">
           <span className="preset-label">
-            Điền nhanh dữ liệu mẫu để kiểm thử 6 tình huống (người dùng vẫn chủ động bấm Thêm):
+            Hoặc điền nhanh dữ liệu mẫu cho 6 tình huống (bạn vẫn bấm Thêm để đưa vào danh sách):
           </span>
           <div className="preset-pills">
             {SCENARIO_PRESETS.map((preset) => (
@@ -232,6 +229,6 @@ export const TaskForm: React.FC<TaskFormProps> = ({
           </div>
         </div>
       )}
-    </section>
+    </div>
   );
 };
